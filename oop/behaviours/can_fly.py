@@ -1,0 +1,2 @@
+class CanFly():
+    pass
